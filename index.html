@@ -159,11 +159,11 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
 
 <style>
 .proc{background:var(--sage)}
-.steps{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;counter-reset:s}
+.steps{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:s}
 .steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px 22px}
 .steps li::before{content:counter(s,decimal-leading-zero);display:block;font-family:Fraunces,serif;font-size:34px;color:var(--gold);line-height:1;margin-bottom:14px}
 .steps h3{font-size:18px;margin-bottom:6px}.steps p{margin:0;color:var(--mute);font-size:15px}
-@media(max-width:980px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.steps li:last-child{grid-column:1/-1}}
+@media(max-width:980px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.steps{grid-template-columns:1fr}}
 </style>
 <section class="band proc" id="proceso"><div class="wrap">
@@ -287,8 +287,7 @@ $('learn').innerHTML=learn.map(([t,d])=>`<li><svg class="ico"><use href="#i-chec
 const steps=[
  ['Escribinos','Por WhatsApp nos contás tu caso.'],
  ['Consulta profesional','Te vinculamos con un médico habilitado.'],
- ['Documentación','Te guiamos para reunir y cargar todo.'],
- ['Presentación','Iniciamos la gestión en 24 hs y la seguimos.'],
+ ['Presentación','Iniciamos la gestión en 24 hs y la seguimos por vos.'],
  ['Tu certificado','Lo recibís y te explicamos cómo usarlo.']
 ];
 $('steps').innerHTML=steps.map(([t,d])=>`<li><h3>${t}</h3><p>${d}</p></li>`).join('');
@@ -296,8 +295,8 @@ const stats=[['9','plantas en floración en tu domicilio'],['40 g','de flores se
 $('stats').innerHTML=stats.map(([n,t])=>`<div class="stat"><b>${n}</b><span>${t}</span></div>`).join('');
 const faq=[
  ['¿Qué es el REPROCANN?','Es el Registro del Programa de Cannabis del Ministerio de Salud de la Nación. Autoriza a personas con indicación médica a cultivar cannabis para uso medicinal y a trasladar sus derivados dentro del país.'],
- ['¿Qué necesito para empezar?','Tu DNI, una consulta con un profesional de la salud con matrícula vigente que indique el tratamiento, y los datos del lugar de cultivo. Nosotros te guiamos con todo lo demás.'],
- ['¿Cuánto tarda el trámite?','Iniciamos tu gestión dentro de las 24 hs de tener tu documentación. La aprobación depende del sistema oficial y de la evaluación profesional; te mantenemos al tanto en cada etapa.'],
+ ['¿Qué necesito para empezar?','Solo escribirnos. Te vinculamos con un profesional de la salud habilitado y nos ocupamos del resto del trámite: no tenés que juntar ni presentar documentación.'],
+ ['¿Cuánto tarda el trámite?','Iniciamos tu gestión dentro de las 24 hs de tu consulta. La aprobación depende del sistema oficial y de la evaluación profesional; te mantenemos al tanto en cada etapa.'],
  ['¿Qué aprendo en un taller de fitoderivados?','A preparar tus propios derivados a partir de tu cultivo: desde el secado y la activación de la planta hasta aceites, tinturas y bálsamos, con buenas prácticas de higiene y conservación.'],
  ['¿Necesito REPROCANN para hacer un taller?','Lo recomendamos, porque te permite cultivar y elaborar tu medicina dentro del marco legal. Si todavía no lo tenés, lo gestionamos juntos antes del taller.'],
  ['¿Puedo viajar con mi medicina?','Sí, con el certificado vigente y tu DNI podés trasladar hasta 40 g de flores secas o hasta 6 frascos de 30 ml dentro de Argentina.'],
