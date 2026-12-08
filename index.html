@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Delta Salud Consultora</title>
+<meta name="claude:search" content="Sitio web de una consultora de cannabis medicinal que gestiona la vinculación y renovación del REPROCANN en Argentina. También ofrece talleres personalizados para elaborar fitoderivados como aceites, tinturas y bálsamos. Muestra servicios, pasos del trámite, qué permite el registro, preguntas frecuentes y contacto por WhatsApp. Estética verde profundo y dorado con una ilustración de islas y río del delta. Landing page, sitio institucional.">
+<link rel="icon" href="/logo.webp">
+<meta property="og:title" content="Delta Salud Consultora">
+<meta property="og:description" content="Gestionamos tu vinculación REPROCANN y te enseñamos a elaborar tus fitoderivados. Escribinos por WhatsApp.">
+<meta property="og:image" content="/logo.webp">
+<meta name="description" content="Consultora en el Delta: trámite REPROCANN, renovaciones y talleres personalizados de fitoderivados (aceites, tinturas, bálsamos). Atención por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: sereno, confiable, cercano; trámite de salud sin estigma.
+   IDEA: un carnet/certificado sellado + paisaje de islas del delta.
+   PICTURE: escena en capas del Delta del Paraná al atardecer dorado.
+   COLOUR and TYPE: verde monte, oro de marca, papel cálido; Marcellus + Source Sans 3.
+   LAYOUT: banda héroe a todo ancho, bandas alternas papel/verde, CTA WhatsApp fijo. */
+:root{color-scheme:light dark;--bg:light-dark(#f6f2e7,#0f1a12);--paper:light-dark(#fffdf7,#16241a);--ink:light-dark(#1b2a1e,#ece6d3);--mute:light-dark(#4f5e51,#b3b9a8);--green:light-dark(#1f4a26,#2c6a36);--deep:#14301a;--gold:light-dark(#a8822c,#d4ad55);--line:light-dark(#e2d9c2,#2a3b2e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0 0 .5em}
+h2{font-size:clamp(30px,4vw,44px)}h3{font-size:22px}
+a{color:inherit}.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wa{background:#1f4a26;color:#fff}.wa:hover{background:#163a1c}.ghost{border-color:var(--gold);color:var(--ink)}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px max(5vw,16px)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Marcellus,serif;font-size:20px;color:var(--green)}
+.brand b{color:var(--gold);font-weight:400}
+.links{display:flex;gap:22px;flex-wrap:wrap}.links a{text-decoration:none;color:var(--mute);font-weight:600;font-size:15px}.links a:hover{color:var(--ink)}
+@media(max-width:820px){.links{display:none}}
+.nav .btn{min-height:42px;padding:0 16px;font-size:15px}
+</style>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#inicio" aria-label="Delta Salud, inicio">
+    <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4 37 34H3Z" fill="none" stroke="#a8822c" stroke-width="3.5"/><path d="M20 12v20" stroke="#1f4a26" stroke-width="2.5"/><path d="M13 16q7-5 14 0M14 20q6 4 12 0" stroke="#1f4a26" stroke-width="2" fill="none"/></svg>
+    <span>Delta <b>Salud</b></span>
+  </a>
+  <nav class="links" aria-label="Secciones"><a href="#servicios">Servicios</a><a href="#talleres">Talleres</a><a href="#proceso">Cómo funciona</a><a href="#permisos">Qué te permite</a><a href="#faq">Preguntas</a></nav>
+  <a class="btn wa" href="https://wa.me/5491131269477?text=Hola%20Delta%20Salud%2C%20quiero%20info%20sobre%20REPROCANN">WhatsApp</a>
+</div></header>
+
+<style>
+.hero{background:linear-gradient(180deg,var(--bg),var(--paper));padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.logo{width:min(300px,70%);display:block;margin-bottom:18px;border-radius:14px;background:#fff;padding:6px}
+.hero h1{font-size:clamp(36px,5vw,54px);color:var(--green)}
+:root[data-theme=dark] .hero h1{color:var(--ink)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .hero h1{color:var(--ink)}}
+.lead{font-size:19px;color:var(--mute);max-width:34em}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 14px}
+.tiny{font-size:14px;color:var(--mute)}
+.scene{position:relative;aspect-ratio:6/5;border-radius:28px 28px 0 0;overflow:hidden;align-self:end}
+.scene svg{position:absolute;inset:0;width:100%;height:100%}
+.seal{position:absolute;right:6%;top:7%;width:30%;aspect-ratio:1;border-radius:50%;background:#14301a;color:#e9cf8a;display:grid;place-items:center;text-align:center;font-family:Marcellus,serif;font-size:clamp(13px,1.6vw,18px);line-height:1.15;border:3px solid #c9a24c;box-shadow:0 10px 30px #0005;animation:float 6s ease-in-out infinite}
+.seal b{display:block;font-size:2.1em;font-weight:400}
+@keyframes float{50%{transform:translateY(-8px)}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.scene{border-radius:22px 22px 0 0}}
+</style>
+<section class="band hero" id="inicio"><div class="wrap">
+  <div>
+    <img class="logo" alt="Delta Salud Consultora" src="data:image/webp;base64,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">
+    <h1>Tu REPROCANN, acompañado de principio a fin</h1>
+    <p class="lead">Gestionamos tu vinculación y el trámite completo para que accedas al cannabis medicinal dentro del marco legal vigente. Atención personalizada, confidencial y sin vueltas.</p>
+    <div class="ctas">
+      <a class="btn wa" href="https://wa.me/5491131269477?text=Hola%20Delta%20Salud%2C%20quiero%20iniciar%20mi%20vinculaci%C3%B3n">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+        Iniciá hoy tu vinculación</a>
+      <a class="btn ghost" href="#proceso">Ver cómo funciona</a>
+    </div>
+    <p class="tiny">Escribinos al <strong style="white-space:nowrap">11 3126 9477</strong> · Instagram <strong>@delta.salud.consultora</strong></p>
+  </div>
+  <div class="scene" aria-hidden="true">
+    <svg viewBox="0 0 600 500" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3dfa6"/><stop offset=".55" stop-color="#e9c77a"/><stop offset="1" stop-color="#d9b066"/></linearGradient>
+        <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5f8a6a"/><stop offset="1" stop-color="#1e4628"/></linearGradient>
+        <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff6d8"/><stop offset=".6" stop-color="#f6dc93"/><stop offset="1" stop-color="#f6dc93" stop-opacity="0"/></radialGradient>
+        <g id="tree"><rect x="-3" y="-6" width="6" height="40" fill="#1a3a20"/><ellipse cx="0" cy="-22" rx="26" ry="30" fill="#2d5a33"/><ellipse cx="-8" cy="-30" rx="14" ry="16" fill="#3d7044"/></g>
+        <g id="leaf" fill="#c9a24c"><path d="M0 0C-4-20-3-40 0-58 3-40 4-20 0 0Z"/><path d="M0 0C-12-14-22-28-30-44-14-34-6-18 0 0Z"/><path d="M0 0C12-14 22-28 30-44 14-34 6-18 0 0Z"/><path d="M0 0C-16-6-30-12-42-22-24-20-10-10 0 0Z"/><path d="M0 0C16-6 30-12 42-22 24-20 10-10 0 0Z"/><rect x="-1.2" y="0" width="2.4" height="18"/></g>
+      </defs>
+      <rect width="600" height="500" fill="url(#sky)"/>
+      <circle cx="210" cy="190" r="120" fill="url(#sun)"/>
+      <circle cx="210" cy="190" r="46" fill="#fbecc0"/>
+      <path d="M0 250Q120 228 240 246T600 236V300H0Z" fill="#7d9a6b"/>
+      <path d="M0 268Q150 250 300 266T600 258V310H0Z" fill="#577a4d"/>
+      <rect y="282" width="600" height="218" fill="url(#water)"/>
+      <g stroke="#f3dfa6" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"><path d="M170 300h80M150 318h120M185 338h50M120 372h60M330 356h70M420 402h90"/></g>
+      <path d="M-20 360Q80 330 200 350T380 372Q300 410 160 410T-20 400Z" fill="#244d2b"/>
+      <use href="#tree" x="40" y="340"/><use href="#tree" x="96" y="346" transform="scale(1)"/><use href="#tree" x="150" y="352"/>
+      <path d="M330 300Q470 280 640 296V350Q520 334 420 336T330 300Z" fill="#2c5a33"/>
+      <use href="#tree" x="470" y="318"/><use href="#tree" x="540" y="312"/>
+      <g transform="translate(410 430)"><path d="M-46 0h92l-14 16h-64Z" fill="#14301a"/><rect x="-14" y="-16" width="26" height="16" rx="3" fill="#f6f2e7"/><path d="M-60 20q60 8 120 0" stroke="#f3dfa6" stroke-opacity=".6" stroke-width="3" fill="none"/></g>
+      <path d="M-10 500Q60 440 140 470T300 500Z" fill="#14301a"/>
+      <g transform="translate(70 486) scale(1.5)"><use href="#leaf"/></g>
+      <g stroke="#14301a" stroke-width="4" stroke-linecap="round"><path d="M560 500q-6-60 4-110M578 500q2-50 16-90M545 500q-14-40-8-80"/></g>
+    </svg>
+    <div class="seal"><span>Inicio de gestión<b>24 hs</b></span></div>
+  </div>
+</div></section>
+
+<style>
+.svc{background:var(--paper)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-top:28px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:24px}
+.card p{margin:0;color:var(--mute)}
+.ic{width:52px;height:52px;border-radius:50%;background:var(--green);display:grid;place-items:center;margin-bottom:14px}
+.ic svg{width:26px;height:26px;stroke:#f3dfa6;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.intro{max-width:40em;color:var(--mute);font-size:18px}
+</style>
+<section class="band svc" id="servicios"><div class="wrap">
+  <h2>Qué hacemos por vos</h2>
+  <p class="intro">Te acompañamos en cada paso para que accedas a tu tratamiento con cannabis de forma legal, segura y personalizada.</p>
+  <div class="grid" id="svcGrid"></div>
+</div></section>
+
+<style>
+.tal .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.jar{position:relative;aspect-ratio:1;max-width:460px;width:100%;justify-self:center}
+.jar svg{width:100%;height:100%}
+.mods{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px;padding:0;list-style:none}
+.mods li{border:1px solid var(--gold);border-radius:999px;padding:6px 14px;font-size:15px;font-weight:600}
+.learn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 22px;margin:0 0 24px;padding:0;list-style:none}
+.learn li{padding-left:28px;position:relative;color:var(--mute)}
+.learn li::before{content:"";position:absolute;left:0;top:.45em;width:14px;height:14px;border-radius:50%;background:var(--gold)}
+.learn b{color:var(--ink);display:block}
+@media(max-width:760px){.tal .wrap{grid-template-columns:1fr}.jar{order:-1;max-width:300px}}
+@media(max-width:480px){.learn{grid-template-columns:1fr}}
+</style>
+<section class="band tal" id="talleres"><div class="wrap">
+  <div>
+    <h2>Talleres de fitoderivados</h2>
+    <p class="intro">Aprendé a transformar tu planta en tu medicina. Talleres personalizados, prácticos y a tu ritmo, para que elabores tus propios derivados con seguridad y confianza.</p>
+    <ul class="learn">
+      <li><b>De la cosecha al frasco</b>Secado, curado y conservación de tus flores.</li>
+      <li><b>Activación de la planta</b>Qué es la descarboxilación y por qué importa.</li>
+      <li><b>Aceites y tinturas</b>Elaboración paso a paso con métodos caseros seguros.</li>
+      <li><b>Bálsamos y cremas</b>Preparados de uso tópico para tu bienestar.</li>
+      <li><b>Higiene y rotulado</b>Buenas prácticas para una medicina prolija y trazable.</li>
+      <li><b>Uso responsable</b>Cómo acompañar tu tratamiento junto a tu profesional.</li>
+    </ul>
+    <ul class="mods" aria-label="Modalidades"><li>Individual</li><li>Grupos reducidos</li><li>Contenido a tu medida</li></ul>
+    <a class="btn wa" href="https://wa.me/5491131269477?text=Hola%2C%20quiero%20info%20sobre%20los%20talleres%20de%20fitoderivados">Consultá por los talleres</a>
+  </div>
+  <div class="jar" aria-hidden="true">
+    <svg viewBox="0 0 400 400">
+      <circle cx="200" cy="200" r="190" fill="var(--paper)" stroke="var(--line)"/>
+      <circle cx="200" cy="200" r="168" fill="none" stroke="#c9a24c" stroke-opacity=".5" stroke-dasharray="2 8" stroke-linecap="round" stroke-width="3"/>
+      <ellipse cx="200" cy="330" rx="130" ry="14" fill="#14301a" opacity=".15"/>
+      <g transform="translate(120 140)">
+        <rect x="16" y="0" width="38" height="26" rx="4" fill="#14301a"/>
+        <rect x="27" y="-26" width="16" height="28" rx="6" fill="#2d5a33"/>
+        <path d="M10 26h50l8 22v130a12 12 0 0 1-12 12H14A12 12 0 0 1 2 178V48Z" fill="#7a4a12"/>
+        <path d="M10 26h50l8 22v130a12 12 0 0 1-12 12H14A12 12 0 0 1 2 178V48Z" fill="url(#amb)" opacity=".7"/>
+        <rect x="10" y="90" width="50" height="56" rx="4" fill="#f6f2e7"/>
+        <path d="M35 132c-2-10-2-20 0-28 2 8 2 18 0 28Zm0 0c-6-6-10-12-13-20 7 4 11 11 13 20Zm0 0c6-6 10-12 13-20-7 4-11 11-13 20Z" fill="#1f4a26"/>
+        <path d="M14 56v110" stroke="#fff" stroke-opacity=".35" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <g transform="translate(205 210)">
+        <path d="M0 18h96v80a10 10 0 0 1-10 10H10A10 10 0 0 1 0 98Z" fill="#e9dfc4"/>
+        <rect x="-4" y="0" width="104" height="22" rx="6" fill="#c9a24c"/>
+        <rect x="14" y="46" width="68" height="34" rx="4" fill="#1f4a26"/>
+        <text x="48" y="68" text-anchor="middle" font-family="Marcellus,serif" font-size="13" fill="#f3dfa6">bálsamo</text>
+      </g>
+      <g transform="translate(262 186) rotate(-20)" fill="#2d5a33">
+        <path d="M0 0C-3-16-2-32 0-46 2-32 3-16 0 0Z"/><path d="M0 0C-10-11-18-22-24-35-11-27-5-14 0 0Z"/><path d="M0 0C10-11 18-22 24-35 11-27 5-14 0 0Z"/><path d="M0 0C-13-5-24-10-34-18-19-16-8-8 0 0Z"/><path d="M0 0C13-5 24-10 34-18 19-16 8-8 0 0Z"/>
+      </g>
+      <g fill="#c9a24c"><circle cx="96" cy="120" r="5"/><circle cx="318" cy="150" r="4"/><circle cx="300" cy="320" r="6"/></g>
+      <defs><linearGradient id="amb" x1="0" x2="1"><stop offset="0" stop-color="#b8741f"/><stop offset="1" stop-color="#4a2a08"/></linearGradient></defs>
+    </svg>
+  </div>
+</div></section>
+
+<style>
+.proc{background:var(--deep);color:#ece6d3}
+.proc h2{color:#f3dfa6}
+.steps{list-style:none;padding:0;margin:32px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:0;counter-reset:s}
+.steps li{position:relative;padding:58px 22px 8px 0;counter-increment:s}
+.steps li::before{content:counter(s);position:absolute;top:0;left:0;width:42px;height:42px;border-radius:50%;border:2px solid #c9a24c;color:#f3dfa6;display:grid;place-items:center;font-family:Marcellus,serif;font-size:20px;background:var(--deep);z-index:1}
+.steps li::after{content:"";position:absolute;top:20px;left:42px;right:0;border-top:2px dashed #c9a24c80}
+.steps li:last-child::after{display:none}
+.steps h3{color:#fff;font-size:20px}.steps p{margin:0;color:#b9c3b0;font-size:16px}
+@media(max-width:600px){.steps li{padding:0 0 26px 62px}.steps li::after{top:42px;bottom:0;left:20px;right:auto;border-top:0;border-left:2px dashed #c9a24c80}}
+</style>
+<section class="band proc" id="proceso"><div class="wrap">
+  <h2>Cómo funciona</h2>
+  <p class="intro" style="color:#b9c3b0">Un proceso simple, con una persona del equipo a tu lado de principio a fin.</p>
+  <ol class="steps" id="steps"></ol>
+</div></section>
+
+<style>
+.perm .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,4vw,56px);align-items:start}
+.cert{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,3vw,32px);box-shadow:0 18px 40px -24px #14301a66;position:relative}
+.cert::before{content:"";position:absolute;inset:10px;border:1px solid var(--gold);border-radius:14px;opacity:.5;pointer-events:none}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.stat{padding:16px;border-radius:14px;background:var(--bg)}
+.stat b{display:block;font-family:Marcellus,serif;font-size:clamp(34px,4vw,46px);font-weight:400;color:var(--gold);line-height:1}
+.stat span{font-size:15px;color:var(--mute)}
+.note{font-size:14px;color:var(--mute);margin-top:16px}
+@media(max-width:760px){.perm .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band perm" id="permisos"><div class="wrap">
+  <div>
+    <h2>Qué te permite tu REPROCANN</h2>
+    <p class="intro">Con un registro vigente tenés respaldo dentro del marco normativo para cultivar en tu domicilio y trasladar tu medicina por todo el país.</p>
+    <a class="btn wa" href="https://wa.me/5491131269477?text=Hola%2C%20quiero%20saber%20si%20puedo%20tramitar%20mi%20REPROCANN">Consultá tu caso</a>
+  </div>
+  <div class="cert">
+    <div class="stats" id="stats"></div>
+    <p class="note">Límites para la categoría autocultivador según la Resolución 1780/2025 del Ministerio de Salud. El permiso dura 3 años y requiere indicación médica. Tené siempre a mano tu certificado vigente y tu DNI.</p>
+  </div>
+</div></section>
+
+<style>
+.faq{background:var(--paper)}
+.faq .wrap{max-width:860px}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:20px 40px 20px 0;font-weight:700;font-size:18px;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:14px;font-size:28px;color:var(--gold);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 0 20px;color:var(--mute)}
+</style>
+<section class="band faq" id="faq"><div class="wrap">
+  <h2>Preguntas frecuentes</h2>
+  <div id="faqList"></div>
+</div></section>
+
+<style>
+.cta{background:var(--green);color:#fff;text-align:center}
+.cta h2{color:#fff}.cta p{color:#dfe8d6;max-width:36em;margin:0 auto 26px}
+.cta .wa{background:#f3dfa6;color:#14301a}.cta .wa:hover{background:#fff}
+.cta .phone{font-family:Marcellus,serif;font-size:clamp(30px,5vw,48px);display:block;margin:18px 0 4px;white-space:nowrap}
+</style>
+<section class="band cta" id="contacto"><div class="wrap">
+  <h2>Damos el primer paso juntos</h2>
+  <p>Contanos tu situación y te decimos qué necesitás. Respondemos por WhatsApp con atención personalizada y total confidencialidad.</p>
+  <a class="btn wa" href="https://wa.me/5491131269477?text=Hola%20Delta%20Salud%2C%20quiero%20iniciar%20mi%20vinculaci%C3%B3n">Escribinos por WhatsApp</a>
+  <span class="phone">11 3126 9477</span>
+  <a href="https://instagram.com/delta.salud.consultora" style="color:#f3dfa6">@delta.salud.consultora</a>
+</div></section>
+
+<style>
+footer{background:var(--deep);color:#9fac97;font-size:14px;padding:32px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between}
+footer p{margin:0;max-width:60em}footer strong{color:#f3dfa6;font-family:Marcellus,serif;font-weight:400;font-size:18px}
+</style>
+<footer><div class="wrap">
+  <div><strong>Delta Salud Consultora</strong><p>Tu salud. Tus derechos. Nuestro compromiso.</p></div>
+  <p>Delta Salud brinda gestión, acompañamiento administrativo y formación. La presentación no implica aprobación automática: los plazos dependen de la documentación presentada, la evaluación del profesional interviniente y el funcionamiento del sistema oficial del Ministerio de Salud de la Nación. No vendemos cannabis ni derivados.</p>
+</div></footer>
+
+<script>
+{
+const ic={
+ doc:'<path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/>',
+ renew:'<path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v5h-5"/>',
+ plane:'<path d="M3 13l18-7-7 18-2-8z"/>',
+ leaf:'<path d="M12 21V9"/><path d="M12 13c-4 0-7-3-7-8 4 0 7 3 7 8zM12 13c4 0 7-3 7-8-4 0-7 3-7 8z"/>',
+ flask:'<path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3"/><path d="M7.5 15h9"/>',
+ book:'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/>',
+ shield:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/>'
+};
+const svc=[
+ ['doc','Vinculación REPROCANN','Te conectamos con un profesional de la salud habilitado y armamos tu inscripción completa.'],
+ ['renew','Renovaciones y actualizaciones','Te avisamos antes del vencimiento y gestionamos la renovación o los cambios de domicilio y cultivo.'],
+ ['plane','Viajá tranquilo','Revisamos que tu registro esté vigente para trasladar tu medicina dentro del país sin inconvenientes.'],
+ ['leaf','Cultivo en regla','Te orientamos para que tu cultivo en casa quede declarado y dentro de los límites permitidos.'],
+ ['flask','Talleres de fitoderivados','Aprendé a transformar tu planta en tu medicina: aceites, tinturas y bálsamos, en talleres a tu medida.'],
+ ['book','Información confiable','Te explicamos cómo funciona el sistema endocannabinoide y tus derechos, con fuentes verificadas.'],
+ ['shield','Confidencialidad total','Tus datos y tu historia se tratan con reserva. Atención personalizada por WhatsApp.']
+];
+document.getElementById('svcGrid').innerHTML=svc.map(([i,t,d])=>`<article class="card"><div class="ic"><svg viewBox="0 0 24 24">${ic[i]}</svg></div><h3>${t}</h3><p>${d}</p></article>`).join('');
+
+const steps=[
+ ['Escribinos','Por WhatsApp nos contás tu caso y resolvemos tus dudas.'],
+ ['Consulta profesional','Te vinculamos con un profesional médico habilitado para tu evaluación.'],
+ ['Documentación','Te guiamos para reunir y cargar todo lo que pide el sistema.'],
+ ['Presentación y seguimiento','Iniciamos la gestión en 24 hs y la seguimos hasta el final.'],
+ ['Tu certificado','Recibís tu permiso y te explicamos cómo usarlo.']
+];
+document.getElementById('steps').innerHTML=steps.map(([t,d])=>`<li><h3>${t}</h3><p>${d}</p></li>`).join('');
+
+const stats=[['9','plantas en floración en tu domicilio declarado'],['40 g','de flores secas para transporte'],['6','frascos de 30 ml de derivados para transporte'],['3 años','de vigencia, renovable']];
+document.getElementById('stats').innerHTML=stats.map(([n,t])=>`<div class="stat"><b>${n}</b><span>${t}</span></div>`).join('');
+
+const faq=[
+ ['¿Qué es el REPROCANN?','Es el Registro del Programa de Cannabis del Ministerio de Salud de la Nación. Autoriza a personas con indicación médica a cultivar cannabis para uso medicinal y a trasladar sus derivados dentro del país.'],
+ ['¿Qué necesito para empezar?','Tu DNI, una consulta con un profesional de la salud con matrícula vigente que indique el tratamiento, y los datos del lugar de cultivo. Nosotros te guiamos con todo lo demás.'],
+ ['¿Cuánto tarda el trámite?','Iniciamos tu gestión dentro de las 24 hs de tener tu documentación. El plazo de aprobación depende del sistema oficial y de la evaluación profesional, así que te mantenemos al tanto en cada etapa.'],
+ ['¿Puedo viajar con mi medicina?','Sí, con el certificado vigente y tu DNI podés trasladar hasta 40 g de flores secas o hasta 6 frascos de 30 ml dentro del territorio argentino.'],
+ ['¿Mis datos son confidenciales?','Sí. Toda la información que compartís con nosotros se maneja con reserva y solo se usa para tu trámite.'],
+ ['¿Qué aprendo en un taller de fitoderivados?','A preparar tus propios derivados a partir de tu cultivo: desde el secado y la activación de la planta hasta aceites, tinturas y bálsamos, con buenas prácticas de higiene y conservación. Armamos el contenido según tu tratamiento y tu experiencia.'],
+ ['¿Necesito tener REPROCANN para hacer un taller?','Recomendamos tenerlo, porque te permite cultivar y elaborar tu medicina dentro del marco legal. Si todavía no lo tenés, podemos gestionarlo juntos antes del taller.'],
+ ['¿Atienden fuera del Delta?','Trabajamos por WhatsApp, así que podemos acompañarte estés donde estés. Escribinos y lo vemos.']
+];
+document.getElementById('faqList').innerHTML=faq.map(([q,a],i)=>`<details${i?'':' open'}><summary>${q}</summary><p>${a}</p></details>`).join('');
+}
+</script>
+</body>
+</html>
