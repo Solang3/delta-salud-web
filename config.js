@@ -1,6 +1,5 @@
-// Datos públicos del proyecto de Supabase (Project Settings → API).
-// La "anon key" es pública por diseño: la seguridad la dan las políticas de supabase/resenas.sql.
+// URL de la aplicación web de Google Apps Script (termina en /exec).
+// Ver google-apps-script/Code.gs para instalarla.
 window.DS_CONFIG = {
-  url: '', // ej.: 'https://abcdefgh.supabase.co'
-  key: ''  // anon public key
+  sheetUrl: '' // ej.: 'https://script.google.com/macros/s/XXXX/exec'
 };

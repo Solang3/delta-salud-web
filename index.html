@@ -306,8 +306,8 @@ $('faqList').innerHTML=faq.map(([q,a],i)=>`<details${i?'':' open'}><summary>${q}
 const SRV={reprocann:'Vinculación REPROCANN',renovacion:'Renovación',taller:'Taller de fitoderivados',otro:'Consulta'};
 const esc=t=>String(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const C=window.DS_CONFIG||{};
-if(C.url&&C.key){
-  fetch(C.url+'/rest/v1/resenas?select=nombre,localidad,servicio,estrellas,comentario,creado&aprobada=eq.true&order=creado.desc&limit=9',{headers:{apikey:C.key,Authorization:'Bearer '+C.key}})
+if(C.sheetUrl){
+  fetch(C.sheetUrl)
   .then(r=>r.ok?r.json():[]).then(rows=>{
     if(!Array.isArray(rows)||!rows.length)return;
     const star='<svg><use href="#i-star"/></svg>';

@@ -119,11 +119,12 @@ f.addEventListener('submit',async e=>{
   if(d.comentario.length<20)return err('Escribí al menos 20 caracteres en tu opinión.');
   if(d.nombre.length<2)return err('Poné tu nombre o iniciales.');
   if(!d.acepta_publicar)return err('Necesitamos tu permiso para publicar la opinión.');
-  if(!C.url||!C.key)return err('El formulario todavía no está conectado. Probá más tarde.');
+  if(!C.sheetUrl)return err('El formulario todavía no está conectado. Probá más tarde.');
   btn.disabled=true;btn.textContent='Enviando…';
   try{
-    const r=await fetch(C.url+'/rest/v1/resenas',{method:'POST',headers:{apikey:C.key,Authorization:'Bearer '+C.key,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify(d)});
-    if(!r.ok)throw new Error(r.status);
+    const r=await fetch(C.sheetUrl,{method:'POST',body:JSON.stringify(d)});
+    const j=await r.json().catch(()=>({}));
+    if(!r.ok||!j.ok)throw new Error(j.error||r.status);
     $('box').innerHTML='<div class="done"><div class="ok"><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg></div><h1>¡Gracias por tu opinión!</h1><p class="lead">La revisamos y en breve va a aparecer en la web.</p><a class="btn2" href="/">Volver al inicio</a></div>';
   }catch(x){err('No pudimos enviarla. Revisá tu conexión e intentá de nuevo.');btn.disabled=false;btn.textContent='Enviar mi opinión';}
 });
