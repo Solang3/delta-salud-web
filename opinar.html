@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dejá tu opinión · Delta Salud</title>
+<meta name="description" content="Contanos cómo fue tu experiencia con Delta Salud Consultora.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/mark.webp">
+<script src="/config.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400&family=Figtree:wght@400;500;600;700&family=Cinzel:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fcfbf8,#0e1611);--card:light-dark(#fff,#152019);--sage:light-dark(#eef3ec,#132018);--ink:light-dark(#18241b,#e9eee6);--mute:light-dark(#5a675d,#a9b5ab);--green:light-dark(#1f4a26,#7fbf86);--gold:light-dark(#a8822c,#d8b25c);--line:light-dark(#e2e6de,#24332a);--err:light-dark(#a3321f,#f08b77)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--sage);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif}
+a{color:inherit}
+.top{display:flex;justify-content:center;padding:22px 16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{height:50px;width:auto}
+.brand span{font-family:Cinzel,Georgia,serif;font-weight:600;font-size:24px;letter-spacing:.04em;white-space:nowrap}
+.brand .d{color:#1f4a26}.brand .s{color:#b08a35}
+@media(prefers-color-scheme:dark){.brand .d{color:#cfe3cc}}
+main{max-width:620px;margin:0 auto 48px;padding:0 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,5vw,40px)}
+h1{font-family:Fraunces,Georgia,serif;font-weight:400;font-size:clamp(30px,6vw,40px);line-height:1.1;margin:0 0 10px}
+.lead{color:var(--mute);margin:0 0 28px}
+label,legend{display:block;font-weight:600;margin:0 0 6px}
+.hint{font-weight:400;color:var(--mute);font-size:14px}
+.f{margin-bottom:22px}
+input[type=text],select,textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;min-height:48px}
+textarea{min-height:140px;resize:vertical}
+input:focus,select:focus,textarea:focus,button:focus-visible,.rate label:focus-within{outline:3px solid var(--gold);outline-offset:2px;border-color:transparent}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+@media(max-width:520px){.row{grid-template-columns:1fr}}
+fieldset{border:0;padding:0;margin:0 0 22px}
+.rate{display:flex;flex-direction:row-reverse;justify-content:flex-end;gap:4px}
+.rate input{position:absolute;opacity:0;width:1px;height:1px}
+.rate label{cursor:pointer;color:var(--line);margin:0;padding:4px;border-radius:10px;line-height:0}
+.rate svg{width:38px;height:38px}
+.rate label:hover,.rate label:hover~label,.rate input:checked~label{color:var(--gold)}
+.chk{display:flex;gap:12px;align-items:flex-start;font-weight:400;font-size:15px;color:var(--mute)}
+.chk input{width:22px;height:22px;flex:none;margin-top:1px;accent-color:#1f4a26}
+.count{float:right;font-weight:400;font-size:13px;color:var(--mute)}
+.hp{position:absolute;left:-9999px}
+button{font:inherit;font-weight:600;min-height:52px;width:100%;border:0;border-radius:999px;background:#1f4a26;color:#fff;cursor:pointer}
+button:disabled{opacity:.6;cursor:wait}
+.msg{margin:14px 0 0;font-size:15px}.msg.err{color:var(--err)}
+.done{text-align:center}.done .ok{width:64px;height:64px;border-radius:50%;background:var(--sage);color:var(--green);display:grid;place-items:center;margin:0 auto 18px}
+.done svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.btn2{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;border:1.5px solid var(--line);text-decoration:none;font-weight:600;margin-top:10px}
+.priv{font-size:13px;color:var(--mute);text-align:center;margin:18px 0 0}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="st" viewBox="0 0 24 24"><path fill="currentColor" d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></symbol></svg>
+<header class="top"><a class="brand" href="/" aria-label="Delta Salud, inicio"><img src="/mark.webp" alt="" width="48" height="50"><span><span class="d">DELTA</span> <span class="s">SALUD</span></span></a></header>
+<main>
+<div class="card" id="box">
+  <h1>¿Cómo fue tu experiencia?</h1>
+  <p class="lead">Tu opinión ayuda a otras personas a animarse a dar el paso. Te lleva un minuto.</p>
+  <form id="form" novalidate>
+    <fieldset>
+      <legend>Tu calificación</legend>
+      <div class="rate" id="rate">
+        <input type="radio" name="estrellas" id="e5" value="5"><label for="e5" title="5 estrellas"><svg aria-hidden="true"><use href="#st"/></svg><span class="hp">5 estrellas</span></label>
+        <input type="radio" name="estrellas" id="e4" value="4"><label for="e4" title="4 estrellas"><svg aria-hidden="true"><use href="#st"/></svg><span class="hp">4 estrellas</span></label>
+        <input type="radio" name="estrellas" id="e3" value="3"><label for="e3" title="3 estrellas"><svg aria-hidden="true"><use href="#st"/></svg><span class="hp">3 estrellas</span></label>
+        <input type="radio" name="estrellas" id="e2" value="2"><label for="e2" title="2 estrellas"><svg aria-hidden="true"><use href="#st"/></svg><span class="hp">2 estrellas</span></label>
+        <input type="radio" name="estrellas" id="e1" value="1"><label for="e1" title="1 estrella"><svg aria-hidden="true"><use href="#st"/></svg><span class="hp">1 estrella</span></label>
+      </div>
+    </fieldset>
+    <div class="f">
+      <label for="servicio">¿Qué hiciste con nosotros?</label>
+      <select id="servicio" name="servicio" required>
+        <option value="">Elegí una opción</option>
+        <option value="reprocann">Vinculación REPROCANN</option>
+        <option value="renovacion">Renovación</option>
+        <option value="taller">Taller de fitoderivados</option>
+        <option value="otro">Otra consulta</option>
+      </select>
+    </div>
+    <div class="f">
+      <label for="comentario">Tu opinión <span class="count" id="count">0 / 600</span></label>
+      <textarea id="comentario" name="comentario" maxlength="600" required placeholder="¿Cómo te acompañamos? ¿Qué fue lo que más te sirvió?"></textarea>
+    </div>
+    <div class="row">
+      <div class="f">
+        <label for="nombre">Nombre <span class="hint">· como querés que aparezca</span></label>
+        <input type="text" id="nombre" name="nombre" maxlength="40" autocomplete="given-name" placeholder="Ej.: Laura G." required>
+      </div>
+      <div class="f">
+        <label for="localidad">Localidad <span class="hint">· opcional</span></label>
+        <input type="text" id="localidad" name="localidad" maxlength="40" placeholder="Ej.: Tigre">
+      </div>
+    </div>
+    <div class="hp" aria-hidden="true"><label for="web">No completar</label><input type="text" id="web" name="web" tabindex="-1" autocomplete="off"></div>
+    <div class="f"><label class="chk"><input type="checkbox" id="acepta" required><span>Acepto que mi opinión se publique en la web de Delta Salud con el nombre que puse. No compartas datos de salud ni información personal que no quieras hacer pública.</span></label></div>
+    <button type="submit" id="send">Enviar mi opinión</button>
+    <p class="msg" id="msg" role="status"></p>
+  </form>
+</div>
+<p class="priv">Revisamos cada opinión antes de publicarla. Nunca mostramos datos de contacto.</p>
+</main>
+<script>
+{
+const $=id=>document.getElementById(id);
+const C=window.DS_CONFIG||{};
+const f=$('form'),msg=$('msg'),btn=$('send'),ta=$('comentario');
+ta.addEventListener('input',()=>{$('count').textContent=ta.value.length+' / 600'});
+const err=t=>{msg.className='msg err';msg.textContent=t};
+f.addEventListener('submit',async e=>{
+  e.preventDefault();msg.textContent='';
+  if($('web').value)return;
+  const est=f.querySelector('input[name=estrellas]:checked');
+  const d={estrellas:est?+est.value:0,servicio:$('servicio').value,comentario:ta.value.trim(),nombre:$('nombre').value.trim(),localidad:$('localidad').value.trim()||null,acepta_publicar:$('acepta').checked};
+  if(!d.estrellas)return err('Elegí una calificación de 1 a 5 estrellas.');
+  if(!d.servicio)return err('Contanos qué hiciste con nosotros.');
+  if(d.comentario.length<20)return err('Escribí al menos 20 caracteres en tu opinión.');
+  if(d.nombre.length<2)return err('Poné tu nombre o iniciales.');
+  if(!d.acepta_publicar)return err('Necesitamos tu permiso para publicar la opinión.');
+  if(!C.url||!C.key)return err('El formulario todavía no está conectado. Probá más tarde.');
+  btn.disabled=true;btn.textContent='Enviando…';
+  try{
+    const r=await fetch(C.url+'/rest/v1/resenas',{method:'POST',headers:{apikey:C.key,Authorization:'Bearer '+C.key,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify(d)});
+    if(!r.ok)throw new Error(r.status);
+    $('box').innerHTML='<div class="done"><div class="ok"><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg></div><h1>¡Gracias por tu opinión!</h1><p class="lead">La revisamos y en breve va a aparecer en la web.</p><a class="btn2" href="/">Volver al inicio</a></div>';
+  }catch(x){err('No pudimos enviarla. Revisá tu conexión e intentá de nuevo.');btn.disabled=false;btn.textContent='Enviar mi opinión';}
+});
+}
+</script>
+</body>
+</html>
