@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Delta Salud Consultora</title>
-<meta name="claude:search" content="Sitio web de una consultora de cannabis medicinal que gestiona la vinculación y renovación del REPROCANN en Argentina y ofrece talleres personalizados de fitoderivados como aceites, tinturas y bálsamos. Estilo wellness moderno, claro y luminoso, con fotos grandes del delta, plantas y preparados, tarjetas limpias y contacto por WhatsApp. Landing page, sitio institucional.">
+<meta name="claude:search" content="Sitio web de una consultora de cannabis medicinal que gestiona la vinculación y renovación del REPROCANN en Argentina y ofrece talleres personalizados de fitoderivados como aceites, tinturas y bálsamos. Estilo wellness moderno, claro y luminoso, con ilustraciones vectoriales del delta, plantas y preparados, tarjetas limpias y contacto por WhatsApp. Landing page, sitio institucional.">
 <meta name="description" content="Consultora en el Delta: trámite REPROCANN, renovaciones y talleres personalizados de fitoderivados. Atención por WhatsApp.">
 <meta property="og:title" content="Delta Salud Consultora">
 <meta property="og:description" content="Gestionamos tu vinculación REPROCANN y te enseñamos a elaborar tus fitoderivados.">
-<meta property="og:image" content="/img/delta.jpg">
-<link rel="icon" href="/logo.webp">
+<meta property="og:image" content="/logo.webp">
+<link rel="icon" href="/mark.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Figtree:wght@400;500;600;700&family=Cinzel:wght@500;600&display=swap" rel="stylesheet">
 <style>
 /* VOICE: wellness boutique: calmo, luminoso, confiable, sin estigma.
    IDEA: una clínica boutique a orillas del río: fotos naturales, aire, tarjetas suaves.
-   PICTURE: foto grande del delta al amanecer con chips flotantes de confianza.
+   PICTURE: ilustración vectorial del delta al amanecer con chips flotantes de confianza.
    COLOUR and TYPE: blanco cálido, verde monte de marca, salvia suave, toque dorado; Fraunces + Figtree.
    LAYOUT: héroe partido con foto redondeada, bandas blanco/salvia, verde profundo para permisos y CTA. */
 :root{color-scheme:light dark;--bg:light-dark(#fcfbf8,#0e1611);--card:light-dark(#ffffff,#152019);--sage:light-dark(#eef3ec,#132018);--ink:light-dark(#18241b,#e9eee6);--mute:light-dark(#5a675d,#a9b5ab);--green:light-dark(#1f4a26,#7fbf86);--deep:#173a1f;--gold:light-dark(#a8822c,#d8b25c);--line:light-dark(#e6e9e2,#24332a);--r:22px}
@@ -35,6 +35,7 @@ img{display:block;max-width:100%}a{color:inherit}.wrap{max-width:1200px;margin:0
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
 .photo{border-radius:var(--r);overflow:hidden;background:var(--sage)}.photo img{width:100%;height:100%;object-fit:cover}
+.photo.ill{background:light-dark(#f4f7f1,#e9efe5)}.photo.ill img{object-fit:contain}
 .ico{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -58,13 +59,18 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
 .nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:12px max(5vw,18px)}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
-.brand img{height:40px;width:auto;border-radius:8px;background:#fff}
+.brand img{height:54px;width:auto}
+.brand span{font-family:Cinzel,Georgia,serif;font-weight:600;font-size:clamp(20px,2.2vw,26px);letter-spacing:.04em;white-space:nowrap;line-height:1}
+.brand .d{color:#1f4a26}.brand .s{color:#b08a35}
+:root[data-theme=dark] .brand .d{color:#cfe3cc}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .brand .d{color:#cfe3cc}}
+@media(max-width:380px){.brand img{height:44px}.brand span{font-size:18px}}
 .links{display:flex;gap:26px}.links a{text-decoration:none;color:var(--mute);font-weight:500;font-size:15px}.links a:hover{color:var(--ink)}
 .nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 @media(max-width:860px){.links{display:none}}
 </style>
 <header class="nav"><div class="wrap">
-  <a class="brand" href="#inicio" aria-label="Delta Salud Consultora, inicio"><img src="/logo.webp" alt="Delta Salud Consultora" width="67" height="40"></a>
+  <a class="brand" href="#inicio" aria-label="Delta Salud Consultora, inicio"><img src="/mark.webp" alt="" width="51" height="54"><span><span class="d">DELTA</span> <span class="s">SALUD</span></span></a>
   <nav class="links" aria-label="Secciones"><a href="#servicios">Servicios</a><a href="#talleres">Talleres</a><a href="#proceso">Cómo funciona</a><a href="#permisos">Tu REPROCANN</a><a href="#faq">Preguntas</a></nav>
   <a class="btn pri" href="https://wa.me/5491131269477?text=Hola%20Delta%20Salud%2C%20quiero%20info"><svg class="ico"><use href="#i-wa"/></svg>WhatsApp</a>
 </div></header>
@@ -83,7 +89,7 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
 .chip b{display:block;font-size:16px}.chip .dot{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--sage);color:var(--green)}
 .c1{left:-22px;bottom:12%}.c2{right:-14px;top:9%;animation-delay:.15s}
 @keyframes rise{from{opacity:0;transform:translateY(12px)}}
-@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.hero-pic{order:-1;aspect-ratio:4/3.2}.c1{left:12px}.c2{right:12px}}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.hero-pic{order:-1;aspect-ratio:4/3.2}.c1{left:12px;bottom:12px}.c2{right:12px}}
 @media(max-width:420px){.c2{display:none}}
 </style>
 <section class="band hero" id="inicio"><div class="wrap">
@@ -102,7 +108,7 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
     </ul>
   </div>
   <div class="hero-pic">
-    <div class="photo"><img src="/img/delta.jpg" alt="Río y islas del Delta del Paraná al amanecer" width="1280" height="960"></div>
+    <div class="photo"><img src="/img/delta.svg" alt="Ilustración del río y las islas del Delta del Paraná al amanecer" width="1200" height="1000"></div>
     <div class="chip c1"><span class="dot"><svg class="ico"><use href="#i-clock"/></svg></span><span><b>Inicio en 24 hs</b>de tu gestión</span></div>
     <div class="chip c2"><span class="dot"><svg class="ico"><use href="#i-wa"/></svg></span><span><b>11 3126 9477</b>escribinos</span></div>
   </div>
@@ -138,7 +144,7 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
 @media(max-width:520px){.learn{grid-template-columns:1fr}}
 </style>
 <section class="band tal" id="talleres"><div class="wrap">
-  <div class="photo"><img src="/img/taller.jpg" alt="Manos llenando un frasco gotero ámbar con aceite, junto a flores secas y hojas" width="1024" height="1280" loading="lazy"></div>
+  <div class="photo ill"><img src="/img/taller.svg" alt="Ilustración de un frasco gotero, un bálsamo y un mortero con hojas" width="1000" height="1200" loading="lazy"></div>
   <div>
     <p class="kick">Talleres personalizados</p>
     <h2>Aprendé a transformar tu planta en tu medicina</h2>
@@ -184,7 +190,7 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
     <div class="stats" id="stats"></div>
     <p class="note">Límites para la categoría autocultivador según la Resolución 1780/2025 del Ministerio de Salud. Requiere indicación médica. Llevá siempre tu certificado vigente y tu DNI.</p>
   </div>
-  <div class="photo"><img src="/img/planta.jpg" alt="Planta de cannabis en maceta de terracota en una terraza soleada" width="1024" height="1280" loading="lazy"></div>
+  <div class="photo"><img src="/img/planta.svg" alt="Ilustración de una planta de cannabis en maceta de terracota" width="1000" height="1200" loading="lazy"></div>
 </div></section>
 
 <style>
@@ -209,7 +215,7 @@ details p{margin:0 0 22px;color:var(--mute);max-width:40em}
 .cta .btn{background:#f1d89a;color:#14301a}.cta .btn:hover{background:#fff}
 .cta .num{display:block;margin-top:22px;font-family:Fraunces,serif;font-size:clamp(28px,3.4vw,38px);white-space:nowrap}
 .cta .num small{display:block;font-family:Figtree,sans-serif;font-size:15px;color:#cfe0cf}
-.cta .photo{border-radius:0;min-height:320px}
+.cta .photo{border-radius:0;min-height:320px;background:#eef3ec}.cta .photo img{padding:4%}
 @media(max-width:820px){.cta .box{grid-template-columns:1fr}.cta .photo{order:-1;min-height:240px}}
 </style>
 <section class="band cta" id="contacto"><div class="wrap"><div class="box">
@@ -219,7 +225,7 @@ details p{margin:0 0 22px;color:var(--mute);max-width:40em}
     <a class="btn" href="https://wa.me/5491131269477?text=Hola%20Delta%20Salud%2C%20quiero%20iniciar%20mi%20vinculaci%C3%B3n"><svg class="ico"><use href="#i-wa"/></svg>Escribinos por WhatsApp</a>
     <span class="num">11 3126 9477<small>Instagram <a href="https://instagram.com/delta.salud.consultora">@delta.salud.consultora</a></small></span>
   </div>
-  <div class="photo"><img src="/img/consulta.jpg" alt="Consulta amable en una mesa luminosa con un formulario y té" width="1280" height="1024" loading="lazy"></div>
+  <div class="photo ill"><img src="/img/consulta.svg" alt="Ilustración de un celular con chat, un formulario completado y una taza de té" width="1200" height="1000"></div>
 </div></div></section>
 
 <style>
